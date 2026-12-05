@@ -44,7 +44,7 @@ httptools==0.6.4
 httpx==0.28.1
 huggingface-hub==0.28.1
 humanfriendly==10.0
-idna==3.10
+idna==3.15
 importlib_metadata==8.5.0
 importlib_resources==6.5.2
 ipdb==0.13.13
