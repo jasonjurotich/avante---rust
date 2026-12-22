@@ -112,7 +112,7 @@ pillow==11.1.0
 posthog==3.11.0
 prompt_toolkit==3.0.50
 propcache==0.2.1
-protobuf==5.29.3
+protobuf==5.29.6
 ptyprocess==0.7.0
 pure_eval==0.2.3
 pyasn1==0.6.1
